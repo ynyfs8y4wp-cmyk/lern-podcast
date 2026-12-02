@@ -2777,6 +2777,20 @@
         "Texto y voces se crean con IA. Lo indicamos abiertamente, como exige la Ley de IA europea.",
         "Texto e vozes são criados com IA. Informamos abertamente, como exige o AI Act europeu."
       ]
+    ],
+    [
+      [
+        "Wie lösche ich mein Konto und alle Daten?",
+        "How do I delete my account and all data?",
+        "¿Cómo elimino mi cuenta y todos los datos?",
+        "Como excluo minha conta e todos os dados?"
+      ],
+      [
+        "Unter „Konto“ findest du ganz unten „Konto löschen“. Damit werden dein Konto, alle Kinderprofile, Hörspiele und Audiodateien endgültig gelöscht. Gehören noch andere Personen zu eurer Familie, bleibt die gemeinsame Bibliothek für sie erhalten.",
+        "Under “Account” you will find “Delete account” at the bottom. It permanently deletes your account, all child profiles, stories and audio files. If other people still belong to your family, the shared library stays available to them.",
+        "En «Cuenta» encontrarás abajo «Eliminar cuenta». Así se eliminan de forma definitiva tu cuenta, todos los perfiles infantiles, cuentos y archivos de audio. Si otras personas siguen en tu familia, la biblioteca compartida se mantiene para ellas.",
+        "Em “Conta” você encontra, no final, “Excluir conta”. Isso exclui definitivamente sua conta, todos os perfis infantis, histórias e arquivos de áudio. Se outras pessoas ainda fizerem parte da sua família, a biblioteca compartilhada continua disponível para elas."
+      ]
     ]
   ],
   "formen": {
