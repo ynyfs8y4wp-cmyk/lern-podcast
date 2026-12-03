@@ -2724,6 +2724,20 @@
     ],
     [
       [
+        "Wer kann die Angaben über mein Kind sehen?",
+        "Who can see the details about my child?",
+        "¿Quién puede ver los datos de mi hijo?",
+        "Quem pode ver os dados do meu filho?"
+      ],
+      [
+        "Niemand aus unserem Team sieht Kinderprofile oder Hörspiele, außer du meldest ein Hörspiel. Die Angaben einer Bestellung löschen wir automatisch, sobald das Hörspiel fertig ist. Es gibt keine Werbung, keine Tracker und keine Analyse-Werkzeuge. Dein Konto mit allen Daten löschst du jederzeit selbst unter „Konto“.",
+        "No one on our team sees child profiles or stories unless you report a story. We automatically delete the details of an order as soon as the story is finished. There are no ads, no trackers and no analytics tools. You can delete your account and all its data yourself at any time under “Account”.",
+        "Nadie de nuestro equipo ve perfiles ni cuentos, salvo que informes de un problema con un cuento. Borramos automáticamente los datos de un pedido en cuanto el cuento está listo. No hay publicidad, ni rastreadores, ni herramientas de análisis. Puedes borrar tu cuenta con todos sus datos cuando quieras en «Cuenta».",
+        "Ninguém da nossa equipe vê perfis ou histórias, a não ser que você denuncie uma história. Apagamos automaticamente os dados de um pedido assim que a história fica pronta. Não há anúncios, rastreadores nem ferramentas de análise. Você pode apagar sua conta com todos os dados quando quiser em “Conta”."
+      ]
+    ],
+    [
+      [
         "In welcher Sprache wird das Hörspiel erzählt?",
         "Which language is the story told in?",
         "¿En qué idioma se cuenta el cuento?",
